@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Yona Mwano
 
-**AI Engineer & Full-Stack Developer from Tanzania 🇹🇿**
+**Full-Stack Developer from Tanzania 🇹🇿**
 
-I build practical AI products for African businesses and communities — WhatsApp AI agents for shops, job platforms, POS systems, and Swahili-first tools that work on low budgets and real phones.
+I build practical AI products for African businesses and communities, job platforms, POS systems, and Swahili-first tools that work on low budgets and real phones.
 
 🌐 **Live product:** [AjiraHub — Tanzania jobs platform](https://ajirahub.online) · 📺 YouTube: **ONE ZONE**
 
@@ -49,7 +49,7 @@ I build practical AI products for African businesses and communities — WhatsAp
 - 🎬 Short promo videos for businesses
 - 📄 Professional CVs
 
-📩 Reach me through [ajirahub.online](https://ajirahub.online)
+
 
 ---
 
